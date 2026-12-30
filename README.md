@@ -196,6 +196,8 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Qampanion](https://github.com/qampanion/qampanion) - Open-source macOS tool for deterministic iOS and Android E2E testing with a visual editor, screenshot comparison, API and script steps, CLI, and MCP server.
 - [FlaUI for Python](https://github.com/amruthvvkp/flaui-uiautomation-wrapper) - Open-source (MIT) Python library for testing Windows desktop apps (WinForms, WPF, Win32 and Store apps) through UI Automation. Typed port of the C# FlaUI library that works with pytest, behave, unittest or Robot Framework.
 
+- [Broken Link Checker & SEO Site Audit](https://apify.com/lings.york/site-audit-broken-links-metadata-sitemap) - No-code Apify Actor that audits a website you own or are authorized to check for broken links, page metadata, and sitemap issues. Paid, $0.002 per page successfully audited + $0.00005 actor start; duplicate, failed, and robots-disallowed pages are not charged.
+
 ### Test Execution Infrastructure
 - [apksim](https://apksim.dev) - Open-source (Apache-2.0) runner for Android instrumented tests (Espresso, Compose UI, UiAutomator) that needs no emulator: the app and its test APK run as one process on an Apple Silicon Mac, or in a Docker container on a Linux CI runner without KVM.
 - [OpenDeviceRouter](https://github.com/QA-army/open-device-router) - Open-source (MIT) device and browser session router with reproducible GitHub Actions cold-boot and SDK session benchmarks plus verified teardown receipts.
