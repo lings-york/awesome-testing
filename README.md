@@ -195,7 +195,6 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [TWD](https://twd.dev) - Open-source (MIT) in-browser test runner that runs frontend tests inside your real dev app, with a live sidebar and built-in API mocking. Works with React, Vue, Angular, Solid and more, and a CLI runs the same tests headlessly in CI.
 - [Qampanion](https://github.com/qampanion/qampanion) - Open-source macOS tool for deterministic iOS and Android E2E testing with a visual editor, screenshot comparison, API and script steps, CLI, and MCP server.
 - [FlaUI for Python](https://github.com/amruthvvkp/flaui-uiautomation-wrapper) - Open-source (MIT) Python library for testing Windows desktop apps (WinForms, WPF, Win32 and Store apps) through UI Automation. Typed port of the C# FlaUI library that works with pytest, behave, unittest or Robot Framework.
-
 - [Broken Link Checker & SEO Site Audit](https://apify.com/lings.york/site-audit-broken-links-metadata-sitemap) - No-code Apify Actor that audits a website you own or are authorized to check for broken links, page metadata, and sitemap issues. Paid, $0.002 per page successfully audited + $0.00005 actor start; duplicate, failed, and robots-disallowed pages are not charged.
 
 ### Test Execution Infrastructure
